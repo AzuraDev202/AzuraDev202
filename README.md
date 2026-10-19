@@ -11,7 +11,7 @@ We are an independent digital media team managing our own video and display adve
 We utilize the Google Ads API strictly for internal operations, including:
 - Automated campaign performance reporting and analytics.
 - Budget pacing and bidding adjustments across our managed accounts.
-- Ad creative performance tracking.
+- Ad creative performance tracking..
 
 **Contact Information:**
 - **Administrator:** Ho Hung
