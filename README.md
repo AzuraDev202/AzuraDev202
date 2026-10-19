@@ -2,11 +2,17 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=AzuraDev202&fontSize=50&animation=fadeIn&fontAlignY=40" alt="AzuraDev202 Banner"/>
 </div>
 
-## 👋 Hi, I'm AzuraDev202!
+# AzuraDev Media - Internal Marketing & Automation
 
-Welcome to my GitHub profile! I'm a passionate developer, creator, and lifelong learner who loves to build cool things and solve interesting problems.
+**About Us:**
+We are an independent digital media team managing our own video and display advertising campaigns on Google Ads. 
 
-### 📫 How to reach me
+**Our Internal Tooling:**
+We utilize the Google Ads API strictly for internal operations, including:
+- Automated campaign performance reporting and analytics.
+- Budget pacing and bidding adjustments across our managed accounts.
+- Ad creative performance tracking.
 
-- Email: **Azura.dev.02@gmail.com**
-- GitHub: [AzuraDev202](https://github.com/AzuraDev202)
+**Contact Information:**
+- **Administrator:** Ho Hung
+- **Contact Email:** azura.dev.02@gmail.com
