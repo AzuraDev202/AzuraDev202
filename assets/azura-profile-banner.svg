@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
   <title id="title">AzuraDev202 — Build. Break. Refactor. Repeat.</title>
-  <desc id="desc">Dark terminal-inspired banner with cyan and violet accents.</desc>
+  <desc id="desc">Light terminal-inspired banner with sky blue, mint and lavender accents.</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090e1b"/><stop offset="1" stop-color="#18132e"/></linearGradient>
-    <linearGradient id="accent" x2="1" y2="0"><stop stop-color="#38e5ff"/><stop offset="1" stop-color="#ad8cff"/></linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#91a5db" stroke-opacity=".09"/></pattern>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#EAF8FF"/><stop offset=".52" stop-color="#E6FAF3"/><stop offset="1" stop-color="#F3E9FF"/></linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%"><stop stop-color="#0879B8"/><stop offset="1" stop-color="#8861C9"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#5287B5" stroke-opacity=".09"/></pattern>
   </defs>
   <rect width="1200" height="310" rx="22" fill="url(#bg)"/>
   <rect width="1200" height="310" rx="22" fill="url(#grid)"/>
-  <rect x="1" y="1" width="1198" height="308" rx="21" fill="none" stroke="#394464"/>
-  <path d="M32 47H1168" stroke="#394464"/>
-  <circle cx="33" cy="25" r="5" fill="#ff6978"/><circle cx="52" cy="25" r="5" fill="#f9cc67"/><circle cx="71" cy="25" r="5" fill="#5de6ae"/>
-  <g font-family="monospace"><text x="92" y="30" fill="#9daed0" font-size="13">azura@github:~</text>
-  <text x="42" y="90" fill="#38e5ff" font-size="19">&gt; whoami</text>
-  <text x="40" y="160" fill="#eef4ff" font-size="66" font-weight="bold" letter-spacing="-2">Azura<tspan fill="#66dfff">Dev</tspan>202<tspan fill="#b59aff">_</tspan></text>
-  <text x="44" y="201" fill="#bfcbe4" font-size="23">Build. Break. Refactor. Repeat.</text>
-  <text x="44" y="250" fill="#8ca4c7" font-size="15" letter-spacing="2">AI / GAME DEV / AUTOMATION / SOFTWARE</text>
-  <text x="1150" y="278" text-anchor="end" fill="#8ca4c7" font-size="13">01 / EXPERIMENT MODE</text></g>
+  <rect x="1" y="1" width="1198" height="308" rx="21" fill="none" stroke="#C2D9E9"/>
+  <path d="M32 47H1168" stroke="#C2D9E9"/>
+  <circle cx="33" cy="25" r="5" fill="#F28B99"/><circle cx="52" cy="25" r="5" fill="#FFD075"/><circle cx="71" cy="25" r="5" fill="#55CBA0"/>
+  <g font-family="monospace"><text x="92" y="30" fill="#526A86" font-size="13">azura@github:~</text>
+  <text x="42" y="90" fill="#0879B8" font-size="19">&gt; whoami</text>
+  <text x="40" y="160" fill="#17365B" font-size="66" font-weight="bold" letter-spacing="-2">Azura<tspan fill="#0879B8">Dev</tspan>202<tspan fill="#8861C9">_</tspan></text>
+  <text x="44" y="201" fill="#405D7B" font-size="23">Build. Break. Refactor. Repeat.</text>
+  <text x="44" y="250" fill="#486784" font-size="15" letter-spacing="2">AI / GAME DEV / AUTOMATION / SOFTWARE</text>
+  <text x="1150" y="278" text-anchor="end" fill="#486784" font-size="13">01 / EXPERIMENT MODE</text></g>
   <g transform="translate(915 155)" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linejoin="round">
     <path d="M0 -81L93 -27V27L0 81L-93 27V-27Z" opacity=".45"/>
     <path d="M0 -61L70 -20V20L0 61L-70 20V-20Z"/>
